@@ -1,0 +1,6 @@
+{
+  "name": "handwrite-notes",
+  "displayName": "手写笔记渲染",
+  "version": "1.0.0",
+  "description": "把 Markdown 笔记渲染成真实横线纸手写页并导出 PNG 与 A4 PDF。"
+}
